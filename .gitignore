@@ -1,0 +1,8 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+
+# Keys (IMPORTANT)
+terra-key-ec2
+terra-key-ec2.pub
